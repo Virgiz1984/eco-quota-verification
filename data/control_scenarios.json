@@ -1,0 +1,81 @@
+[
+  {
+    "name": "Scenario A: baseline moderate exceedance",
+    "pollutants": [
+      {
+        "name": "NOx",
+        "emission_tpy": 112.0,
+        "quota_tpy": 100.0,
+        "weight": 1.2,
+        "unit_emission": "tpy",
+        "unit_quota": "tpy"
+      },
+      {
+        "name": "SO2",
+        "emission_tpy": 55.0,
+        "quota_tpy": 60.0,
+        "weight": 1.0,
+        "unit_emission": "tpy",
+        "unit_quota": "tpy"
+      },
+      {
+        "name": "PM10",
+        "emission_tpy": 31.0,
+        "quota_tpy": 25.0,
+        "weight": 1.5,
+        "unit_emission": "tpy",
+        "unit_quota": "tpy"
+      }
+    ]
+  },
+  {
+    "name": "Scenario B: high single-pollutant violation",
+    "pollutants": [
+      {
+        "name": "NOx",
+        "emission_tpy": 90.0,
+        "quota_tpy": 100.0,
+        "weight": 1.0,
+        "unit_emission": "tpy",
+        "unit_quota": "tpy"
+      },
+      {
+        "name": "SO2",
+        "emission_tpy": 120.0,
+        "quota_tpy": 60.0,
+        "weight": 1.0,
+        "unit_emission": "tpy",
+        "unit_quota": "tpy"
+      },
+      {
+        "name": "PM10",
+        "emission_tpy": 20.0,
+        "quota_tpy": 25.0,
+        "weight": 1.0,
+        "unit_emission": "tpy",
+        "unit_quota": "tpy"
+      }
+    ]
+  },
+  {
+    "name": "Scenario C: dimensional mismatch check",
+    "pollutants": [
+      {
+        "name": "NOx",
+        "emission_tpy": 105.0,
+        "quota_tpy": 100.0,
+        "weight": 1.0,
+        "unit_emission": "kg/day",
+        "unit_quota": "tpy"
+      },
+      {
+        "name": "SO2",
+        "emission_tpy": 62.0,
+        "quota_tpy": 60.0,
+        "weight": 1.0,
+        "unit_emission": "tpy",
+        "unit_quota": "tpy"
+      }
+    ]
+  }
+]
